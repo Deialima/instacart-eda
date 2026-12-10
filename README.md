@@ -114,7 +114,7 @@ jupyter notebook notebooks/notebook_Projeto_3_EN.ipynb
 
 **Andreia Lima**
 Data Analyst & Aspiring Data Scientist
-[GitHub](https://github.com/Deialima) · [LinkedIn](https://www.linkedin.com/in/andreia-lima-4a8747168/)
+[GitHub](https://github.com/Deialima) · [LinkedIn](https://www.linkedin.com/in/andreia-m-lima/)
 
 ---
 
